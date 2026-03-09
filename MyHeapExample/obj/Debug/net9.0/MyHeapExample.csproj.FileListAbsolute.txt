@@ -1,0 +1,14 @@
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/bin/Debug/net9.0/MyHeapExample
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/bin/Debug/net9.0/MyHeapExample.deps.json
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/bin/Debug/net9.0/MyHeapExample.runtimeconfig.json
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/bin/Debug/net9.0/MyHeapExample.dll
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/bin/Debug/net9.0/MyHeapExample.pdb
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.AssemblyInfoInputs.cache
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.AssemblyInfo.cs
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.csproj.CoreCompileInputs.cache
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.dll
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/refint/MyHeapExample.dll
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.pdb
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/MyHeapExample.genruntimeconfig.cache
+/Users/sor-team/Documents/source/MyHeapExample/MyHeapExample/obj/Debug/net9.0/ref/MyHeapExample.dll
